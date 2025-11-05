@@ -1,0 +1,237 @@
+:root{
+  --blue-900: #0e3d86;   /* fond page */
+  --blue-800: #1a4da3;
+  --blue-600: #2f67cc;   /* boutons secondaires */
+  --blue-500: #2f80ed;   /* bouton Facebook approx */
+  --gray-700: #374151;
+  --gray-500: #6b7280;
+  --border:   #e5e7eb;
+  --white:    #ffffff;
+
+  /* Taille des logos : modifie seulement ces 2 lignes pour redimensionner */
+  --logo-mark-size: 36px;
+  --logo-word-height: 20px;
+}
+
+/* page */
+.login-page{
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:24px;
+  background: var(--blue-900);
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color:#0b1a2a;
+}
+
+/* carte */
+.login-card{
+  width:min(980px, 92vw);
+  min-height:480px;
+  background:#fff;
+  border-radius:12px;
+  box-shadow:0 30px 60px rgba(0,0,0,.18);
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  overflow:hidden;
+}
+
+/* colonne gauche */
+.promo{
+  background: linear-gradient(135deg, var(--blue-800), #2a6edc);
+  color:#eaf2ff;
+  padding:48px 40px;
+  display:grid;
+  align-content:center;
+  gap:18px;
+}
+.brand{
+  display:flex; 
+  align-items:center; 
+  gap:10px; 
+  margin-bottom:4px;
+}
+
+.brand-mark{ 
+   width: var(--logo-mark-size);
+   height: var(--logo-mark-size); 
+   object-fit:contain; 
+  }
+
+.brand-word{
+  height: var(--logo-word-height); 
+  object-fit:contain;
+ }
+
+.promo-title{ 
+  font-size:28px; 
+  font-weight:800; 
+  letter-spacing:.2px; 
+  margin:8px 0 4px; 
+}
+
+.promo-sub{  
+  font-size:15px; 
+  opacity:.95; 
+}
+
+.promo-foot{
+   font-size:13px; 
+   opacity:.9;
+   margin-top:12px;
+   }
+
+.btn.ghost{
+  height:44px; 
+  padding:0 20px; 
+  border-radius:8px;
+  background:transparent; 
+  color:#fff; 
+  border:1.5px solid #ffffff;
+  font-weight:700; 
+  cursor:pointer;
+}
+
+.btn.ghost:hover{ 
+  background: rgba(255,255,255,.1); 
+}
+
+/* colonne droite */
+.panel{ 
+  padding:40px; 
+  display:grid; 
+  align-content:center;
+ }
+
+.panel-title{ 
+  font-size:22px; 
+  color:#0b1a2a; 
+  margin:0 0 14px; }
+
+/* formulaire */
+.form{ 
+  display:grid; 
+  gap:10px; 
+  width:min(400px, 90%); 
+}
+
+.label{ 
+  font-size:13px; 
+  color:var(--gray-700); 
+}
+
+.input{
+  height:44px; 
+  border:1px solid var(--border); 
+  border-radius:6px;
+  padding:0 12px; 
+  background:#f9fafb; 
+  font-size:15px;
+  outline:none; 
+  transition:border-color .2s, background .2s;
+}
+
+.input:focus{ 
+  border-color: var(--blue-600); 
+  background:#fff; 
+}
+
+.input-error{ 
+  border-color:#dc2626; 
+}
+
+.error{ 
+  color:#dc2626; 
+  font-size:12px; 
+  margin-top:-4px; 
+}
+
+.remember{ 
+  display:flex; 
+  align-items:center; 
+  gap:8px; 
+  font-size:14px; 
+  color:var(--gray-700); 
+  margin:2px 0 8px; 
+}
+
+.remember input{ 
+  width:16px; 
+  height:16px; }
+
+/* boutons actions */
+.actions{ 
+  display:flex;
+   gap:10px; 
+  flex-wrap:wrap;
+ }
+
+.btn{
+  height:44px; 
+  padding:0 18px; 
+  border-radius:8px; 
+  border:none; 
+  cursor:pointer;
+  font-weight:700; 
+  letter-spacing:.2px;
+}
+
+.btn.primary{
+   background:#1f6bd6; 
+   color:#fff; 
+  }
+
+.btn.primary:disabled{ 
+  opacity:.6; 
+  cursor:not-allowed; 
+}
+
+.btn.secondary{ 
+  background:#e9efff; 
+  color:#1b4fb3; 
+}
+
+/* sociaux */
+.socials{ 
+  display:grid; 
+  gap:10px; 
+  margin-top:12px; 
+}
+
+.btn.social{ 
+  display:flex; 
+  align-items:center; 
+  gap:10px; 
+  justify-content:center;
+ }
+
+.btn.social.fb{ 
+  background: var(--blue-500); 
+  color:#fff; 
+}
+
+.btn.social.google{ 
+  background:#ffffff; 
+  color:#2f2f2f; 
+  border:1px solid var(--border); 
+}
+
+.icon{ 
+  width:18px; 
+  height:18px; 
+}
+
+/* responsive */
+@media (max-width: 900px){
+  .login-card{ 
+    grid-template-columns: 1fr;
+   }
+
+  .promo{ 
+    order: -1; border-radius: 0 0 12px 12px;
+   }
+
+  .panel{ 
+    padding-top:28px; 
+  }
+}
